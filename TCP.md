@@ -1,0 +1,2 @@
+# Tansmission Control Protocol 'TCP'
+tcp is a network protocol that is used to send data over a network. Tcp sends data in small packets after establishing a connection. These packets are accounted for by the receiver and if any are dropped the sender sends the dropped packets again. TCP uses IPs and ports for addressing. Unlike UDP, TCP accounts for dropped packets and makes sure that the receiver gets all of the data. Once the transmission is complete the connection is terminated.
