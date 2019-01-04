@@ -1,0 +1,2 @@
+# Name spaces
+With socket.io you can 'namespace your sockets. This allows you to essentially have different endpoints for your emits. A socket defaults to the '/' name space, however you can define namespaces with additional paths so a socket connected to a name space could be handled in a unique manner. Namespaces may contain room and that can change what listeners hear what emits
