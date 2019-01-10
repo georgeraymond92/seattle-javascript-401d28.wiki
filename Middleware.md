@@ -1,0 +1,2 @@
+# Middleware
+Middleware is used in express to handle the flow of data. You might potentially put some sort of middleware in the middle of you server file before your routes that authenticates the requests coming in. You also would use middleware build into express such as app use json, this makes sure the requests coming in are parsed to json format. 
