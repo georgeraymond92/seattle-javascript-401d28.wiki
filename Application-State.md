@@ -1,4 +1,4 @@
-# Application State
+## Application State  And Redux
 
 Redux is a predictable state container for JavaScript apps.It helps you write applications that behave consistently. State is read-only: The only way to change the state is to emit an action, an object describing what happened.
 
